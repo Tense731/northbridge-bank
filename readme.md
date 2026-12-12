@@ -5,6 +5,20 @@
 
 A front-end demonstration of a Canadian retail banking website, written in plain **HTML, CSS and JavaScript** with no build step. It has public product pages and calculators, a simulated sign-in, a customer dashboard, simulated transfers and payments, credit card management, budgeting tools, settings and customer support.
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?logo=netlify&logoColor=white)
+
+## Project highlights
+
+- Canadian retail banking product catalogue and financial calculators
+- Simulated customer dashboard, accounts, transfers and bill payments
+- Credit card management, spending insights and savings goals
+- Custom SVG charts, client-side routing and modular JavaScript
+- Light and dark themes, keyboard navigation and accessibility preferences
+
+## Live demo
+
+The Netlify demo URL will be added once confirmed. This is a fictional banking portfolio project, not a live financial service.
+
 ## Quick start
 
 **Option 1: open the file.** Double-click `index.html`. Everything works offline except the icons and web fonts, which load from a CDN.
@@ -103,3 +117,7 @@ This is not a secure banking system. A production version would need:
 - **Hardening:** a content security policy, CSRF protection, input validation on the server, and an independent security review and penetration test.
 
 All rates, fees and figures are illustrative examples, not offers. Interac and e-Transfer are trademarks of their owner and are mentioned only to describe the feature. No real payment network is connected.
+
+## Developer
+
+**Abon Bamise (Tense)** — [GitHub profile](https://github.com/Tense731)
