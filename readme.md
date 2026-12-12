@@ -17,7 +17,9 @@ A front-end demonstration of a Canadian retail banking website, written in plain
 
 ## Live demo
 
-The Netlify demo URL will be added once confirmed. This is a fictional banking portfolio project, not a live financial service.
+[Launch Northbridge International Bank demo](https://northbridge-bank.netlify.app/)
+
+This is a fictional banking portfolio project, not a live financial service.
 
 ## Quick start
 
